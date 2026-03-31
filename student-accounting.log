@@ -1,0 +1,40 @@
+1763730999915:list
+1763731022007:add --fn Aaa --ln Aaa -a 12
+1763731041432:add --fn Aaa --ln Aaa --a 13
+1763731168287:add --fn Aaaa --ln Aaaa --a 14
+1763731308764:add -f Aaaa -l Aaaa -a 14
+1764878254852:list
+1764878274893:clear
+1764878355936:add -f aaa -l aaa -a 12
+1764878364014:list
+1764878428690:remove -id 1
+1764878660047:remove --id 1
+1764878815516:add --f aaa --l aaa --a 12
+1764879343650:add -f aaa -l aaa -a 12
+1764879596656:add --firstName aaa --lastName aaa --age 12
+1764879727416:add -f aaa -l aaaa -a 12
+1764879774720:add aaa aaa 12
+1764879847875:remove -i 1
+1764879857319:remove --id 1
+1764879928760:remove -id 1
+1764879946200:remove --id 1
+1764880044056:add aaa aaa 12
+1764880102155:add --f ddd --l ddd --a 12
+1764880350875:add -f aaa -l aaa -a 12
+1764880389517:add --f aaa --l aaa --a 12
+1764880593347:add --f fff --l ssss --a 12
+1764880705219:add --f aaa --l aaaa --a 33
+1764880753027:add --f aaa --l aaa -a 12
+1764880765909:add --f aaa --l aaa --a 12
+1764880938008:add --f aaa --l aaaa --a 12
+1764881015670:stacktrace
+1764881087426:add --f aaa --l aaa --a 12
+1764881172996:add --f aaa --l aaa --a 23
+1764881334337:add --f aaa --l aaa --a 12
+1764881344803:stacktrace
+1764881411507:add --f aaa --l aaa --a 12
+1764881500678:add --f aaa --l aaa --a 1
+1764881540685:add --f aaa --l aaa --a 12
+1764881549197:clear
+1764881552338:list
+1764881635344:clear-students

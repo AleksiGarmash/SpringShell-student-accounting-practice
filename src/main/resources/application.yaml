@@ -1,0 +1,14 @@
+spring:
+  application:
+    name: student-accounting
+  shell:
+    interactive:
+      enabled: true
+    noninteractive:
+      enabled: false
+    main:
+      web-application-type: none
+
+app:
+  student-service:
+    enabled: false
